@@ -1,0 +1,89 @@
+🔎 IP Scanner – Fast Network Device Discovery
+IP Scanner is a lightweight Python tool that quickly scans a local network to identify active devices.
+It performs parallel ping requests using multithreading, making the scan extremely fast even across large IP ranges.
+
+Perfect for network diagnostics, home LAN mapping, device discovery, and quick connectivity checks.
+
+✨ Features
+🚀 Ultra‑fast scanning using multithreading (up to 50 parallel workers)
+
+📡 Customizable network base (e.g., 192.168.1.X)
+
+🎯 Adjustable scan range (default: .1 to .254)
+
+🔍 Detects devices that respond to ping
+
+📋 Displays a clean list of active IPs
+
+🛡️ Safe error handling and clean exit
+
+📦 Installation
+1️⃣ Requirements
+Make sure you have:
+
+Python 3.10+
+
+pip installed
+
+Download Python here:
+👉 https://www.python.org/downloads/latest/
+
+During installation, remember to check “Add Python to PATH”.
+
+2️⃣ Clone the repository
+bash
+git clone https://github.com/your-username/ip-scanner.git
+cd ip-scanner
+3️⃣ Install dependencies
+This tool uses the pythonping library.
+
+Install it with:
+
+bash
+pip install pythonping
+▶️ Usage
+Run the scanner:
+
+bash
+python ip_scanner.py
+You will be prompted for:
+
+Network base  
+Example:
+
+Codice
+Enter the first three numbers of the network (e.g., 192.168.0):
+Start IP  
+Press Enter to default to 1
+
+End IP  
+Press Enter to default to 254
+
+Example scan:
+
+Codice
+Scan 192.168.1.X (From .1 to .254)...
+Please wait...
+Active devices will appear as:
+
+Codice
+[ACTIVE] -> 192.168.1.12 (It responds to pings.)
+When finished, you’ll see:
+
+Codice
+=== SCAN COMPLETE ===
+TOTAL DEVICE FOUND: 7
+Press Enter to close the program.
+
+📁 Project Structure
+Codice
+ip-scanner/
+│
+├── ip_scanner.py   # Main script
+└── README.md        # Documentation
+🛠️ Compatibility
+✔️ Windows
+
+✔️ Linux
+
+✔️ macOS
