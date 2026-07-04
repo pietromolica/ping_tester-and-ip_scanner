@@ -1,0 +1,79 @@
+🛰️ Ping Tester – Real‑Time Connection Monitoring
+Ping Tester is a lightweight Python tool that continuously monitors your network connection by pinging a target IP address.
+It displays real‑time latency, warns you when the connection drops, and even plays an audible alert on Windows systems.
+
+Ideal for diagnosing network instability, micro‑disconnections, lag spikes, or general connectivity issues.
+
+✨ Features
+🔍 Continuous ping monitoring
+
+📡 Default target: 8.8.8.8 (Google DNS)
+
+⏱️ Shows average latency for each cycle
+
+⚠️ Alerts when the connection is lost or the IP becomes unreachable
+
+🔊 Audible beep on Windows when a disconnection occurs
+
+🛡️ Robust error handling (no crashes)
+
+⌨️ Safe exit using CTRL + C
+
+📦 Installation
+1️⃣ Requirements
+Make sure you have:
+
+Python 3.10+
+
+pip (Python package manager)
+
+Download Python here:
+👉 https://www.python.org/downloads/latest/
+
+During installation, remember to check “Add Python to PATH”.
+
+2️⃣ Clone the repository
+bash
+git clone https://github.com/your-username/ping-tester.git
+cd ping-tester
+3️⃣ Install dependencies
+The script uses the pythonping library.
+
+Install it with:
+
+bash
+pip install pythonping
+▶️ Usage
+Run the script:
+
+bash
+python ping_tester.py
+You will be prompted for an IP address:
+
+Codice
+IP:
+Press Enter without typing anything to use the default 8.8.8.8
+
+The monitor will start and update every 2 seconds
+
+To stop the program:
+
+👉 Press CTRL + C
+
+📁 Project Structure
+Codice
+ping-tester/
+│
+├── ping_tester.py   # Main script
+└── README.md        # Documentation
+🧠 Source Code
+The main logic is contained in:
+
+python
+# (Code is already included in the repository)
+🛠️ Compatibility
+✔️ Windows (with sound alert)
+
+✔️ Linux
+
+✔️ macOS
